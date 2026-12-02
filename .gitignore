@@ -1,0 +1,26 @@
+# Raw PhysioNet data (download separately, never commit)
+data/raw/
+data/training_setA/
+data/training_setB/
+*.psv
+*.zip
+
+# Large processed files (kept in Google Drive instead)
+data/processed/
+outputs/*.parquet
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Colab / tunnel leftovers
+cloudflared
+log.txt
+streamlit.log
+nohup.out
+
+# macOS
+.DS_Store
